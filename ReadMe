@@ -1,0 +1,24 @@
+## Getting Started
+1. Clone or download the repository.
+2. Install any required dependencies.
+3. Run the application as described below.
+
+## Instructions
+
+- **Virtual Environment Setup**:  
+    To ensure dependencies are managed cleanly, create a Python virtual environment:
+    ```
+    python3 -m venv venv
+    source venv/bin/activate
+    ```
+    Then, install required dependencies:
+    ```
+    pip install -r requirements.txt
+    ```
+
+- **Running the Project**:  
+    After installing dependencies, run the application using this commands in terminal:
+    ```
+    uvicorn app.main:app --reload
+    ```
+    Then enter to FastApi Swager using docs > http://127.0.0.1:8000/docs
